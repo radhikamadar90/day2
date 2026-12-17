@@ -1,0 +1,27 @@
+body{
+   background-color: rgb(190, 141, 141);
+   font-family: Arial, Helvetica, sans-serif;
+   text-align: center;
+}
+ .card{
+   width: 200px;
+   background-color: #e6d1b7;
+   margin: 50px auto;
+   padding: 20px;
+   border-top: 50px solid color rgb(172, 36, 36);
+   border-radius: 50px;
+   box-shadow: 3px 3px 10px rgb(236, 182, 182);
+}
+img{
+   width: 100px;
+   height: 100px;
+   border-radius: 50%;
+   border: 2px solid rgb(240, 235, 235);
+   
+
+}
+.titel{
+   border-color: rgb(228, 212, 212);
+  margin-top: 20pox;
+
+}

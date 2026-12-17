@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: lightblue;
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav{
+            background-color: black;
+            text-align: center;
+            padding: 20px;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin: 10px;
+        }
+        .card{
+            background-color: white;
+            padding: 20px;
+            border-radius: 40px;
+            text-align: center;
+        }
+        img{
+            max-width: 100%;
+            height: auto;
+            border-radius: 30px;
+        }
+       @media(min-width : 600px){
+        .container{
+           background-color: blue;
+           grid-template-columns: 1fr 1fr;
+        }
+       
+       }
+        header{
+            background-color: gray;
+        }
+        @media(min-width:600px){
+            .container{
+                background-color: red;
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <h1>Welcome</h1>
+    <p>we have complited web design yisin for mobile desktop and tablet</p>
+    <nav>
+        <a href="">home</a>
+         <a href="">About</a>
+          <a href="">service</a>
+           <a href="">contact</a>
+    </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="card">
+                <img src="https://picsum.photos/seed/picsum/200/300" alt="">
+                <h3>Mountain</h3>
+                <p>mountain is very wonderfull</p>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/200/300?grayscale" alt="">
+                <h3>animal</h3>
+                <p>a pot tells about so manu things</p>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/id/870/200/300?grayscale&blur=2" alt="">
+                <h3>lighthouse</h3>
+                <p>a light house is a very beautyfulk</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>BCA 1 year student @copy right , address is KLE</p>
+    </footer>
+</body>
+</html>
